@@ -1,0 +1,461 @@
+/**
+ * CF7 Database Storage - Admin Styles
+ */
+
+/* Main Container */
+.cf7db-wrap {
+    margin: 20px 20px 20px 0;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cf7db-wrap h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+/* Filters Section */
+.cf7db-filters {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.cf7db-filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.cf7db-filter-group label {
+    font-weight: 600;
+    font-size: 12px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cf7db-filter-group select,
+.cf7db-filter-group input[type="text"] {
+    padding: 12px 16px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.95);
+    color: #1d2327;
+}
+
+.cf7db-filter-group select:focus,
+.cf7db-filter-group input[type="text"]:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+    outline: none;
+    background: #ffffff;
+}
+
+.cf7db-filter-group button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 24px;
+    font-weight: 600;
+    background: #ffffff;
+    color: #667eea;
+    border: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.cf7db-filter-group button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cf7db-filter-group button .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+.cf7db-filter-group button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Loading State */
+.cf7db-loading {
+    text-align: center;
+    padding: 80px 20px;
+    color: #646970;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.cf7db-loading .spinner {
+    float: none;
+    margin: 0 auto 20px;
+}
+
+/* No Data State */
+.cf7db-no-data {
+    text-align: center;
+    padding: 80px 20px;
+    color: #646970;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.cf7db-no-data .dashicons {
+    font-size: 64px;
+    width: 64px;
+    height: 64px;
+    color: #c3c4c7;
+    margin-bottom: 20px;
+}
+
+.cf7db-no-data p {
+    font-size: 18px;
+    margin: 0;
+    color: #646970;
+}
+
+/* Table Container */
+.cf7db-table-container {
+    overflow-x: auto;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    margin-top: 20px;
+    background: #ffffff;
+}
+
+/* Table Styles */
+.cf7db-table {
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cf7db-table thead th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 18px;
+    border-bottom: none;
+}
+
+.cf7db-table tbody tr {
+    transition: all 0.2s ease;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.cf7db-table tbody tr:hover {
+    background-color: #f6f7f7;
+    transform: scale(1.001);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cf7db-table tbody td {
+    padding: 18px;
+    vertical-align: top;
+    border-bottom: 1px solid #f0f0f1;
+    color: #1d2327;
+}
+
+/* Column Widths */
+.cf7db-col-id {
+    width: 80px;
+    font-weight: 600;
+    color: #667eea;
+}
+
+.cf7db-col-form {
+    width: 200px;
+}
+
+.cf7db-col-data {
+    min-width: 300px;
+}
+
+.cf7db-col-date {
+    width: 200px;
+    color: #646970;
+}
+
+.cf7db-col-actions {
+    width: 120px;
+    text-align: center;
+}
+
+/* Data Details */
+.cf7db-data-details {
+    margin-top: 16px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 8px;
+    border: 1px solid #e2e4e7;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cf7db-data-row {
+    padding: 12px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    border-bottom: 1px solid rgba(226, 228, 231, 0.5);
+}
+
+.cf7db-data-row:last-child {
+    border-bottom: none;
+}
+
+.cf7db-data-row strong {
+    display: inline-block;
+    min-width: 150px;
+    color: #1d2327;
+    font-weight: 700;
+}
+
+/* Buttons */
+.cf7db-table .button {
+    padding: 8px 16px;
+    height: auto;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.cf7db-table .button-small {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.cf7db-table .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cf7db-view-btn {
+    background: #667eea;
+    color: #ffffff;
+    border: none;
+}
+
+.cf7db-view-btn:hover {
+    background: #5568d3;
+}
+
+.button-link-delete {
+    color: #dc3232;
+    border-color: #dc3232;
+}
+
+.button-link-delete:hover {
+    background: #dc3232;
+    color: #ffffff;
+    border-color: #dc3232;
+}
+
+/* Pagination */
+.cf7db-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-top: 1px solid #e2e4e7;
+}
+
+.cf7db-page-info {
+    font-size: 15px;
+    color: #1d2327;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.cf7db-pagination .button {
+    min-width: 120px;
+    padding: 10px 20px;
+    background: #667eea;
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+}
+
+.cf7db-pagination .button:hover {
+    background: #5568d3;
+}
+
+.cf7db-pagination .button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Form Settings Panel */
+#cf7db-panel fieldset {
+    padding: 25px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border: 2px solid #e2e4e7;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+#cf7db-panel legend {
+    font-weight: 700;
+    font-size: 15px;
+    padding: 0 15px;
+    color: #1d2327;
+}
+
+#cf7db-panel label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#cf7db-panel label input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    cursor: pointer;
+}
+
+#cf7db-panel .description {
+    margin-top: 15px;
+    color: #646970;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Notice Styles */
+.cf7db-wrap .notice {
+    margin: 0 0 25px;
+    animation: fadeIn 0.4s ease;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .cf7db-filters {
+        flex-wrap: wrap;
+    }
+
+    .cf7db-filter-group {
+        flex: 1 1 calc(50% - 10px);
+        min-width: 200px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cf7db-wrap {
+        padding: 20px;
+        margin: 20px 10px;
+    }
+
+    .cf7db-filters {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .cf7db-filter-group {
+        width: 100%;
+    }
+
+    .cf7db-table-container {
+        overflow-x: scroll;
+    }
+
+    .cf7db-table {
+        min-width: 800px;
+    }
+
+    .cf7db-pagination {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cf7db-pagination .button {
+        width: 100%;
+    }
+}
+
+/* Utility Classes */
+.cf7db-text-center {
+    text-align: center;
+}
+
+.cf7db-mb-20 {
+    margin-bottom: 20px;
+}
+
+.cf7db-mt-20 {
+    margin-top: 20px;
+}
+
+/* Smooth scrollbar for table */
+.cf7db-table-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.cf7db-table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.cf7db-table-container::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 4px;
+}
+
+.cf7db-table-container::-webkit-scrollbar-thumb:hover {
+    background: #5568d3;
+}

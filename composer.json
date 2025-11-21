@@ -1,0 +1,22 @@
+{
+    "name": "yourname/cf7-database-storage",
+    "description": "Contact Form 7 Database Storage Plugin",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "CF7DB\\": "includes/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "composer/installers": "^1.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    }
+}
